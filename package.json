@@ -48,7 +48,7 @@
     "dependencies": {
         "@hono/node-server": "^2.1.13",
         "@hono/zod-openapi": "^1.6.4",
-        "@scalar/core": "^0.5.62",
+        "@scalar/core": "^0.5.65",
         "@scalar/hono-api-reference": "^0.12.20",
         "bcrypt": "^6.0.0",
         "dotenv": "^18.0.10",
